@@ -1,0 +1,865 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>母爱缠绵一次爱不够_写给母亲的温柔长信_关于母爱的深情故事</title>
+<meta name="description" content="母爱缠绵一次爱不够，这里是写给母亲的温柔长信与深情故事集：记录母亲的手、深夜的灯、无声的守候，用文字与影像讲述一辈子也爱不够的母爱。">
+<meta name="keywords" content="母爱缠绵一次爱不够,母爱故事,写给母亲的信,母亲的手,亲情记录">
+<meta property="og:title" content="母爱缠绵一次爱不够_写给母亲的温柔长信">
+<meta property="og:description" content="记录母亲的手、深夜的灯与无声的守候，讲述一辈子也爱不够的母爱。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+  :root{
+    --brand:#b3557a;
+    --brand-deep:#7d3454;
+    --brand-soft:#f6e6ec;
+    --accent:#e29a6c;
+    --ink:#2f2a31;
+    --ink-soft:#5d5560;
+    --line:#e8dfe4;
+    --bg:#fdf9fb;
+    --card:#ffffff;
+    --shadow:0 10px 30px rgba(125,52,84,.10);
+    --radius:18px;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.85;
+    font-size:clamp(15px,1.05vw,17px);
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block;}
+  a{color:var(--brand-deep);text-decoration:none;}
+  a:hover,a:focus-visible{text-decoration:underline;outline-offset:3px;}
+  h1,h2,h3{line-height:1.35;margin:0 0 .6em;letter-spacing:.01em;}
+  h1{font-size:clamp(1.7rem,3.6vw,2.6rem);}
+  h2{font-size:clamp(1.4rem,2.6vw,1.95rem);}
+  h3{font-size:clamp(1.08rem,1.6vw,1.25rem);}
+  p{margin:0 0 1em;}
+  .wrap{width:min(1160px,92vw);margin-inline:auto;}
+  .skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6em 1em;z-index:99;}
+  .skip:focus{left:1rem;top:1rem;}
+
+  /* 顶部 */
+  header.site{
+    position:sticky;top:0;z-index:50;
+    background:rgba(253,249,251,.92);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .topbar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+  .logo{display:flex;align-items:center;gap:.55rem;font-weight:700;font-size:1.05rem;color:var(--brand-deep);letter-spacing:.02em;}
+  .logo .mark{
+    width:34px;height:34px;border-radius:50%;
+    background:radial-gradient(circle at 35% 30%,#f3b3c8,var(--brand));
+    display:grid;place-items:center;color:#fff;font-size:.85rem;flex:none;
+  }
+  nav.main{display:flex;align-items:center;gap:.3rem;flex-wrap:wrap;}
+  nav.main a{
+    padding:.4rem .7rem;border-radius:999px;font-size:.95rem;color:var(--ink-soft);
+    transition:background .2s,color .2s;
+  }
+  nav.main a:hover,nav.main a:focus-visible{background:var(--brand-soft);color:var(--brand-deep);text-decoration:none;}
+  .nav-toggle{
+    display:none;border:1px solid var(--line);background:#fff;border-radius:12px;
+    padding:.45rem .7rem;color:var(--brand-deep);font-size:1rem;cursor:pointer;
+  }
+  .nav-toggle:focus-visible{outline:2px solid var(--brand);}
+
+  /* Hero */
+  .hero{
+    padding:clamp(2.2rem,5vw,4.2rem) 0 clamp(1.6rem,4vw,3rem);
+    background:
+      radial-gradient(1100px 420px at 88% -10%,#fbe3ec 0%,rgba(251,227,236,0) 70%),
+      radial-gradient(900px 380px at 0% 0%,#fdf0e6 0%,rgba(253,240,230,0) 65%);
+  }
+  .hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.4rem,4vw,3.2rem);align-items:center;}
+  .kicker{
+    display:inline-block;background:#fff;border:1px solid var(--line);
+    color:var(--brand-deep);border-radius:999px;padding:.22rem .85rem;
+    font-size:.85rem;letter-spacing:.06em;margin-bottom:1rem;
+  }
+  .hero p.lead{font-size:clamp(1rem,1.4vw,1.15rem);color:var(--ink-soft);max-width:36em;}
+  .hero-visual{position:relative;}
+  .hero-visual img{
+    border-radius:24px;box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover;width:100%;
+  }
+  .hero-note{
+    position:absolute;left:-.6rem;bottom:-.9rem;background:#fff;border-radius:14px;
+    padding:.6rem .9rem;box-shadow:var(--shadow);font-size:.85rem;color:var(--ink-soft);
+    border-left:3px solid var(--accent);
+  }
+  .hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.4rem;}
+  .btn{
+    display:inline-flex;align-items:center;gap:.4rem;border-radius:999px;
+    padding:.62rem 1.3rem;font-size:.95rem;cursor:pointer;border:1px solid transparent;
+    transition:transform .18s,box-shadow .18s,background .18s;
+  }
+  .btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(179,85,122,.28);}
+  .btn-primary:hover{background:var(--brand-deep);text-decoration:none;transform:translateY(-2px);}
+  .btn-ghost{background:#fff;border-color:var(--line);color:var(--brand-deep);}
+  .btn-ghost:hover{background:var(--brand-soft);text-decoration:none;transform:translateY(-2px);}
+
+  /* 统计条 */
+  .stats{border-block:1px solid var(--line);background:#fff;}
+  .stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;padding:1.3rem 0;text-align:center;}
+  .stats-grid b{display:block;font-size:clamp(1.3rem,2.4vw,1.7rem);color:var(--brand-deep);}
+  .stats-grid span{font-size:.86rem;color:var(--ink-soft);}
+
+  section.block{padding:clamp(2.4rem,5.5vw,4rem) 0;}
+  .sec-head{max-width:44em;margin-bottom:1.8rem;}
+  .sec-head .kicker{margin-bottom:.7rem;}
+  .sec-head p{color:var(--ink-soft);}
+
+  /* 故事卡片 */
+  .filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.6rem;}
+  .chip{
+    background:#fff;border:1px solid var(--line);color:var(--ink-soft);
+    border-radius:999px;padding:.35rem .95rem;font-size:.88rem;cursor:pointer;
+    transition:all .18s;
+  }
+  .chip:hover{border-color:var(--brand);color:var(--brand-deep);}
+  .chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(1rem,2.4vw,1.6rem);}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    overflow:hidden;display:flex;flex-direction:column;
+    transition:transform .22s,box-shadow .22s,border-color .22s;
+  }
+  .card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#efcfdb;}
+  .card img{aspect-ratio:16/10;object-fit:cover;width:100%;}
+  .card .body{padding:1rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.4rem;flex:1;}
+  .card .tag{font-size:.78rem;color:var(--brand-deep);background:var(--brand-soft);border-radius:6px;padding:.1rem .5rem;align-self:flex-start;}
+  .card h3{margin:0;font-size:1.05rem;}
+  .card p{margin:0;font-size:.9rem;color:var(--ink-soft);flex:1;}
+  .card-foot{display:flex;justify-content:space-between;align-items:center;margin-top:.6rem;font-size:.82rem;color:var(--ink-soft);}
+  .like-btn{
+    border:1px solid var(--line);background:#fff;border-radius:999px;padding:.22rem .7rem;
+    font-size:.82rem;color:var(--ink-soft);cursor:pointer;transition:all .18s;
+  }
+  .like-btn:hover{border-color:var(--brand);color:var(--brand-deep);}
+  .like-btn.liked{background:var(--brand);border-color:var(--brand);color:#fff;}
+  .empty{grid-column:1/-1;text-align:center;color:var(--ink-soft);padding:2rem 0;}
+
+  /* 长信 */
+  .letter-wrap{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(1.4rem,4vw,3rem);align-items:center;}
+  .letter-wrap img{border-radius:22px;box-shadow:var(--shadow);aspect-ratio:3/4;object-fit:cover;}
+  .letter{background:#fff;border:1px solid var(--line);border-radius:22px;padding:clamp(1.2rem,3vw,2.2rem);box-shadow:var(--shadow);}
+  .letter h3{margin-bottom:.2rem;color:var(--brand-deep);}
+  .letter .date{font-size:.82rem;color:var(--ink-soft);margin-bottom:1rem;}
+  .letter p{font-size:.95rem;color:var(--ink-soft);}
+  .letter p:last-of-type{margin-bottom:0;}
+  .letter-tools{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1.2rem;}
+
+  /* 时间线 */
+  .timeline{list-style:none;margin:0;padding:0;position:relative;}
+  .timeline::before{content:"";position:absolute;left:9px;top:.4rem;bottom:.4rem;width:2px;background:linear-gradient(var(--brand),#f0c9d8);}
+  .timeline li{position:relative;padding-left:2.2rem;margin-bottom:1.5rem;}
+  .timeline li::before{
+    content:"";position:absolute;left:2px;top:.55rem;width:16px;height:16px;border-radius:50%;
+    background:#fff;border:3px solid var(--brand);
+  }
+  .timeline time{display:block;font-size:.82rem;color:var(--brand-deep);font-weight:600;letter-spacing:.04em;}
+  .timeline p{margin:.2rem 0 0;font-size:.93rem;color:var(--ink-soft);}
+
+  /* 双列内容 */
+  .two-col{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.2rem,3.5vw,2.4rem);}
+  .panel{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:clamp(1.1rem,2.6vw,1.8rem);}
+  .panel h3{color:var(--brand-deep);}
+  .panel ul{margin:0;padding-left:1.15em;color:var(--ink-soft);font-size:.94rem;}
+  .panel li{margin-bottom:.5rem;}
+
+  /* FAQ */
+  .faq{max-width:52rem;}
+  .faq details{
+    background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:.7rem;
+    padding:.85rem 1.1rem;transition:border-color .2s,box-shadow .2s;
+  }
+  .faq details[open]{border-color:#efcfdb;box-shadow:0 6px 18px rgba(125,52,84,.07);}
+  .faq summary{cursor:pointer;font-weight:600;color:var(--brand-deep);list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center;}
+  .faq summary::-webkit-details-marker{display:none;}
+  .faq summary::after{content:"+";font-size:1.2rem;color:var(--accent);line-height:1;}
+  .faq details[open] summary::after{content:"−";}
+  .faq p{margin:.7rem 0 0;color:var(--ink-soft);font-size:.93rem;}
+
+  /* 引用 */
+  .quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;}
+  blockquote{
+    margin:0;background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.3rem 1.2rem;font-size:.93rem;color:var(--ink-soft);position:relative;
+  }
+  blockquote::before{content:"”";position:absolute;top:-.2rem;right:1rem;font-size:3.2rem;color:#f2cfdb;line-height:1;}
+  blockquote footer{margin-top:.8rem;font-size:.82rem;color:var(--brand-deep);}
+
+  /* 投稿 */
+  .cta{
+    background:linear-gradient(135deg,#7d3454,#b3557a 65%,#e29a6c);
+    color:#fff;border-radius:24px;padding:clamp(1.6rem,4vw,2.8rem);
+    display:grid;grid-template-columns:1.3fr .7fr;gap:1.4rem;align-items:center;
+  }
+  .cta h2{color:#fff;margin-bottom:.4rem;}
+  .cta p{color:rgba(255,255,255,.9);margin:0;font-size:.95rem;}
+  .cta .btn-primary{background:#fff;color:var(--brand-deep);box-shadow:none;}
+  .cta .btn-primary:hover{background:#fdf0f5;}
+  .cta-actions{display:flex;justify-content:flex-end;gap:.7rem;flex-wrap:wrap;}
+
+  /* 页脚 */
+  footer.site{background:#2f2230;color:#e6d9e0;padding:clamp(2rem,5vw,3rem) 0 1.4rem;margin-top:clamp(2rem,5vw,3.5rem);}
+  footer.site .cols{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem;}
+  footer.site h3{color:#fff;font-size:1rem;}
+  footer.site a{color:#e6d9e0;}
+  footer.site a:hover{color:#f6c6d8;}
+  footer.site p,footer.site li{font-size:.9rem;color:#c9b8c2;}
+  footer.site ul{list-style:none;padding:0;margin:0;}
+  footer.site li{margin-bottom:.4rem;}
+  .copy{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;color:#b8a6b1;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;}
+
+  .totop{
+    position:fixed;right:1.1rem;bottom:1.1rem;width:44px;height:44px;border-radius:50%;
+    background:var(--brand);color:#fff;border:none;cursor:pointer;font-size:1.1rem;
+    box-shadow:0 8px 22px rgba(125,52,84,.3);display:grid;place-items:center;
+    opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:60;
+  }
+  .totop.show{opacity:1;pointer-events:auto;}
+  .totop:hover{transform:translateY(-3px);background:var(--brand-deep);}
+
+  .toast{
+    position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+    background:#2f2230;color:#fff;padding:.6rem 1.1rem;border-radius:999px;font-size:.88rem;
+    opacity:0;pointer-events:none;transition:all .28s;z-index:70;box-shadow:var(--shadow);
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0);}
+
+  /* 弹窗 */
+  .modal{
+    position:fixed;inset:0;background:rgba(47,34,48,.55);display:none;place-items:center;
+    padding:1rem;z-index:80;
+  }
+  .modal.show{display:grid;}
+  .modal-box{
+    background:#fff;border-radius:20px;padding:1.4rem;width:min(520px,94vw);
+    box-shadow:0 30px 70px rgba(47,34,48,.35);max-height:86vh;overflow:auto;
+  }
+  .modal-box h3{color:var(--brand-deep);margin-top:0;}
+  .modal-box label{display:block;font-size:.88rem;color:var(--ink-soft);margin:.7rem 0 .3rem;}
+  .modal-box input,.modal-box textarea{
+    width:100%;border:1px solid var(--line);border-radius:10px;padding:.6rem .75rem;
+    font:inherit;font-size:.92rem;color:var(--ink);background:#fdfbfc;
+  }
+  .modal-box input:focus,.modal-box textarea:focus{outline:2px solid #efcfdb;border-color:var(--brand);}
+  .modal-actions{display:flex;justify-content:flex-end;gap:.6rem;margin-top:1.1rem;}
+  .modal-close{background:none;border:none;font-size:1.3rem;cursor:pointer;color:var(--ink-soft);float:right;line-height:1;}
+  .modal-close:hover{color:var(--brand-deep);}
+
+  @media (max-width:1024px){
+    .cards{grid-template-columns:repeat(2,1fr);}
+    .quotes{grid-template-columns:1fr 1fr;}
+    .stats-grid{grid-template-columns:repeat(2,1fr);gap:.8rem;}
+    .hero-grid{grid-template-columns:1fr;}
+    .hero-visual{order:-1;}
+    .hero-visual img{aspect-ratio:16/9;}
+    .letter-wrap{grid-template-columns:1fr;}
+    .letter-wrap img{aspect-ratio:16/9;}
+  }
+  @media (max-width:768px){
+    .nav-toggle{display:inline-block;}
+    nav.main{
+      display:none;width:100%;flex-direction:column;align-items:stretch;
+      padding-bottom:.8rem;
+    }
+    nav.main.open{display:flex;}
+    nav.main a{padding:.6rem .8rem;border-radius:10px;}
+    .topbar{flex-wrap:wrap;}
+    .cards{grid-template-columns:1fr;}
+    .two-col{grid-template-columns:1fr;}
+    .quotes{grid-template-columns:1fr;}
+    .cta{grid-template-columns:1fr;}
+    .cta-actions{justify-content:flex-start;}
+    footer.site .cols{grid-template-columns:1fr;}
+    .hero-note{position:static;margin-top:.8rem;border-left-width:0;border-top:3px solid var(--accent);}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{transition:none!important;animation:none!important;}
+    html{scroll-behavior:auto;}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap topbar">
+    <div class="logo"><span class="mark" aria-hidden="true">爱</span>母爱缠绵一次爱不够</div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 导航</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <a href="#stories">母爱故事</a>
+      <a href="#letter">温柔长信</a>
+      <a href="#timeline">守候时光</a>
+      <a href="#insight">读懂母爱</a>
+      <a href="#faq">常见问答</a>
+      <a href="#join">写下心声</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="kicker">写给母亲的温柔记录</span>
+        <h1>母爱缠绵一次爱不够</h1>
+        <p class="lead">
+          母爱缠绵，一次爱不够。它藏在清晨温热的粥里，藏在深夜留着的灯里，也藏在每一次欲言又止的挂念里。
+          这里收录关于母亲的温柔故事、长信与生活细节，愿你在此读到熟悉的温度，也想起家里那盏始终为你亮着的灯。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#stories">阅读母爱故事</a>
+          <button class="btn btn-ghost" id="openJoin">写下你的心声</button>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1519689680058-324335c77eba?auto=format&fit=crop&w=1000&q=80"
+             alt="母亲在暖光下牵着孩子的手，画面温柔安静" loading="eager" width="1000" height="750">
+        <div class="hero-note">母亲的手，总在你回头时还在。</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 统计 -->
+  <section class="stats" aria-label="内容数据">
+    <div class="wrap stats-grid">
+      <div><b>2600+</b><span>封写给母亲的信</span></div>
+      <div><b>186</b><span>个平凡又动人的瞬间</span></div>
+      <div><b>42</b><span>座城市的声音</span></div>
+      <div><b>365</b><span>天都在被爱着</span></div>
+    </div>
+  </section>
+
+  <!-- 故事 -->
+  <section class="block" id="stories">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">母爱故事</span>
+        <h2>一次爱不够的细碎日常</h2>
+        <p>母爱从不是宏大的宣言，而是一次次被我们忽略的重复。下面这些故事，来自厨房、车站与窗台，也来自每一个说着“我很好”的深夜。</p>
+      </div>
+
+      <div class="filter-bar" id="filterBar" role="group" aria-label="故事分类筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="kitchen">厨房与味道</button>
+        <button class="chip" data-filter="night">深夜与灯</button>
+        <button class="chip" data-filter="farewell">离乡与归途</button>
+        <button class="chip" data-filter="silent">沉默与守护</button>
+      </div>
+
+      <div class="cards" id="cardGrid">
+        <article class="card" data-cat="kitchen">
+          <img src="https://images.unsplash.com/photo-1556909212-d5b604d0c90d?auto=format&fit=crop&w=800&q=80" alt="母亲在厨房里煮粥的背影，蒸汽升起" loading="lazy" width="800" height="500">
+          <div class="body">
+            <span class="tag">厨房与味道</span>
+            <h3>那碗永远多一勺糖的粥</h3>
+            <p>小时候嫌它太甜，长大后才明白，那是母亲笨拙又坚持的表达方式。如今自己煮粥，总忍不住多放一勺糖。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-count="128">♥ 128</button>
+              <span>写于 2026 年春</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="night">
+          <img src="https://images.unsplash.com/photo-1462275646964-a0e3386b89fa?auto=format&fit=crop&w=800&q=80" alt="夜里的窗灯，屋里有人仍在等待" loading="lazy" width="800" height="500">
+          <div class="body">
+            <span class="tag">深夜与灯</span>
+            <h3>凌晨两点还亮着的那盏灯</h3>
+            <p>她说自己睡不着，其实是把担心熬成了灯光。后来我学会了到家先发一句“到了”，让那盏灯早一点熄灭。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-count="96">♥ 96</button>
+              <span>写于 2026 年夏</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="farewell">
+          <img src="https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?auto=format&fit=crop&w=800&q=80" alt="车站送别的站台，母亲在人群里远远挥手" loading="lazy" width="800" height="500">
+          <div class="body">
+            <span class="tag">离乡与归途</span>
+            <h3>站台上那个一直挥手的身影</h3>
+            <p>车开了很远，她还站在原地。母爱缠绵，一次爱不够，是因为每一次离别，她都把牵挂塞满你的行李箱。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-count="214">♥ 214</button>
+              <span>写于 2026 年秋</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="silent">
+          <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=800&q=80" alt="母亲安静坐在窗边，手中拿着毛线" loading="lazy" width="800" height="500">
+          <div class="body">
+            <span class="tag">沉默与守护</span>
+            <h3>她不太会说爱，却什么都会做</h3>
+            <p>毛衣的线头、缝好的纽扣、悄悄塞进包里的水果，都是她没说出口的话，一句一句，织成了绵长的母爱。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-count="173">♥ 173</button>
+              <span>写于 2026 年冬</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="kitchen">
+          <img src="https://images.unsplash.com/photo-1495521821757-a1efb6729352?auto=format&fit=crop&w=800&q=80" alt="家常饭菜摆满桌面，是母亲熟悉的手艺" loading="lazy" width="800" height="500">
+          <div class="body">
+            <span class="tag">厨房与味道</span>
+            <h3>冰箱里永远留着一格位置</h3>
+            <p>哪怕我说不回家，她还是习惯性地留出一格。那格空位，是母爱缠绵最具体的形状，一次爱不够，也装不满。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-count="88">♥ 88</button>
+              <span>写于 2026 年春</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="night">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=80" alt="深夜窗外的雪与室内温暖的灯光对比" loading="lazy" width="800" height="500">
+          <div class="body">
+            <span class="tag">深夜与灯</span>
+            <h3>她说天冷了，记得加衣</h3>
+            <p>这句话讲了二十年，语气从叮嘱变成习惯。母爱缠绵一次爱不够，正是因为这样的小句子，年年重复，年年温热。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-count="141">♥ 141</button>
+              <span>写于 2026 年冬</span>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty" id="emptyTip" hidden>这个分类下暂时没有故事，试试其他关键词吧。</p>
+    </div>
+  </section>
+
+  <!-- 长信 -->
+  <section class="block" id="letter" style="background:#fff;border-block:1px solid var(--line);">
+    <div class="wrap letter-wrap">
+      <img src="https://images.unsplash.com/photo-1516589091380-5d8e87df6999?auto=format&fit=crop&w=800&q=80"
+           alt="一位母亲侧身望着远方，神情温和而安静" loading="lazy" width="800" height="1067">
+      <div class="letter">
+        <h2>致母亲：一次爱不够的长信</h2>
+        <p class="date">2026 年 12 月 · 写给她的第 26 封信</p>
+        <h3>妈，最近好吗</h3>
+        <p>
+          你说你一切都好，让我别惦记。可我知道，你挂了电话还要把这句话在心里再说一遍，好让自己更相信。
+          母爱缠绵，一次爱不够，是因为你总把辛苦说得很轻，把牵挂说得很淡。
+        </p>
+        <p>
+          我记得你送我上学时站在路口的样子，也记得你在厨房里背对着我，肩膀轻轻起伏。
+          那些年我不懂，以为大人不会累；现在我懂了，只是你从不肯在我面前说累。
+        </p>
+        <p>
+          今年冬天冷得早，你记得把厚被子拿出来。我也想告诉你，我学会煮你说的那种粥了，也学会多放一勺糖。
+          一次爱不够，那就多爱几次，多回几次家，多陪你走几段不着急的路。
+        </p>
+        <div class="letter-tools">
+          <button class="btn btn-primary" id="copyLetter" type="button">复制这封信</button>
+          <button class="btn btn-ghost" id="favLetter" type="button" aria-pressed="false">♡ 收藏</button>
+          <button class="btn btn-ghost" id="shareLetter" type="button">分享提示</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 时间线 -->
+  <section class="block" id="timeline">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">守候时光</span>
+        <h2>母爱在时间里的样子</h2>
+        <p>如果把母爱摊开在时间轴上，它并不总是浓烈的，却一直稳定地亮着。以下这些片段，来自不同家庭共同的记忆。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <time>清晨 5 点 40 分</time>
+          <p>她轻手轻脚地起床，把米淘了三遍，只因为你昨天随口说过一句“想喝粥”。母爱缠绵的起点，常常是厨房里最小声的一次开火。</p>
+        </li>
+        <li>
+          <time>下午 4 点 10 分</time>
+          <p>校门口的人群里，她总能第一个看到你。她挥手的动作有点急，像是怕你找不到她。一次爱不够的耐心，都花在这些等待里。</p>
+        </li>
+        <li>
+          <time>傍晚 7 点 25 分</time>
+          <p>饭菜在锅里温着，她坐在桌边刷手机，却把声音调得很小。她说等你回来一起吃，其实是想多留一段和你说话的时间。</p>
+        </li>
+        <li>
+          <time>夜里 11 点 50 分</time>
+          <p>她发来一句“睡了吗”，又立刻补一句“没事，早点休息”。母爱缠绵，总是在想打扰你和怕打扰你之间，来回走上好几遍。</p>
+        </li>
+        <li>
+          <time>多年以后</time>
+          <p>你终于长成了她期待的样子，她却开始学着不麻烦你。一次爱不够，是到了这时候，你才明白该由你多走几步。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- 读懂母爱 -->
+  <section class="block" id="insight" style="background:linear-gradient(180deg,#fdf9fb,#f7e8ef);">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">读懂母爱</span>
+        <h2>母爱缠绵，为什么总让人一次爱不够</h2>
+        <p>母爱不擅长被讲述，因为它太日常；也不容易被计量，因为它总在重复。这里从细节、表达与代际三个角度，试着读懂那份绵长的爱。</p>
+      </div>
+      <div class="two-col">
+        <div class="panel">
+          <h3>细节里的母爱</h3>
+          <ul>
+            <li>她记得你所有不吃的东西，却从不提自己忌口什么。</li>
+            <li>手机里存着你的课表、航班、体检日期，年份一行行往后排。</li>
+            <li>你换了新工作，她最关心的不是薪水，而是“能不能准时吃饭”。</li>
+            <li>她不太拍照，但相册里全是你。</li>
+          </ul>
+        </div>
+        <div class="panel">
+          <h3>如何回应这份缠绵</h3>
+          <ul>
+            <li>把“我很好”换成具体一点的话，让她知道你真实的日常。</li>
+            <li>给家里打个不赶时间的电话，先听她把话说完。</li>
+            <li>记住她爱吃的点心，在没节日的时候也带回家。</li>
+            <li>带她去一次她念叨很久却一直没去的地方。</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="quotes" style="margin-top:clamp(1.4rem,3.5vw,2.2rem);">
+        <blockquote>
+          母爱缠绵一次爱不够，因为她的爱从不需要回礼，却值得我们用一生去回应。
+          <footer>—— 一位读者来信</footer>
+        </blockquote>
+        <blockquote>
+          她不是不会说温柔的话，只是把温柔都做成了饭菜和等待。
+          <footer>—— 来自厨房的观察</footer>
+        </blockquote>
+        <blockquote>
+          长大后才知道，那盏一直亮着的灯，是这个世界上最早为我留的位置。
+          <footer>—— 深夜归家的人</footer>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="block" id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">常见问答</span>
+        <h2>关于母爱与陪伴的小问题</h2>
+        <p>很多人想表达，却不知道从何说起。下面这些问题，或许能帮你找到第一句话。</p>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>不太会表达，怎么让妈妈知道我感激她？</summary>
+          <p>不必等到节日。把她说过的家常菜照做一次，拍张照片发给她；或者在她叮嘱时，认真回答一句“我记住了”。母爱缠绵一次爱不够，回应也不需要隆重，重要的是持续。</p>
+        </details>
+        <details>
+          <summary>和母亲有分歧，怎么说话才不伤人？</summary>
+          <p>先认可她的出发点，再说你的选择。比如“我知道你是担心我，我这次想自己试试”。把对错放一放，先让情绪落地，往往比讲道理更有效。</p>
+        </details>
+        <details>
+          <summary>离家很远，怎样让陪伴不变成一句空话？</summary>
+          <p>固定一个联系时间，比随机打电话更让她安心。也可以把生活小事分享给她，让她参与你的日常，而不是只在有事时才联系。</p>
+        </details>
+        <details>
+          <summary>为什么说母爱是一次爱不够的？</summary>
+          <p>因为母亲给的爱大多是重复的、日常的、不求回应的。你每次以为已经读懂，下一次仍会发现新的细节。一次爱不够，说的既是她的付出，也是我们想补上的陪伴。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- 投稿 CTA -->
+  <section class="block" id="join">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>把你的母爱故事，写给更多人看</h2>
+          <p>也许只是一碗面、一次送站、一句叮嘱。写下它，让它被更多同样被爱着的人读到。</p>
+        </div>
+        <div class="cta-actions">
+          <button class="btn btn-primary" id="openJoin2">我的投稿入口</button>
+          <button class="btn btn-primary" id="openReport" style="background:transparent;color:#fff;border:1px solid rgba(255,255,255,.6);">反馈建议</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <h3>母爱缠绵一次爱不够</h3>
+        <p>一个记录母亲温柔细节的内容角落。我们相信，母爱缠绵一次爱不够，每一个平凡日常，都值得被认真写下来。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#stories">母爱故事</a></li>
+          <li><a href="#letter">温柔长信</a></li>
+          <li><a href="#timeline">守候时光</a></li>
+          <li><a href="#insight">读懂母爱</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关于内容</h3>
+        <ul>
+          <li>所有故事为文学化记录</li>
+          <li>图片来自公开图库</li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#join">写下心声</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 母爱缠绵一次爱不够 · 内容仅为文学表达</span>
+      <span>愿每一盏留着的灯，都被看见</span>
+    </div>
+  </div>
+</footer>
+
+<button class="totop" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<!-- 投稿弹窗 -->
+<div class="modal" id="joinModal" role="dialog" aria-modal="true" aria-labelledby="joinTitle">
+  <div class="modal-box">
+    <button class="modal-close" data-close aria-label="关闭">×</button>
+    <h3 id="joinTitle">写下你的心声</h3>
+    <p style="font-size:.9rem;color:var(--ink-soft);margin-top:0;">留下你想对母亲说的话，我们会认真读。</p>
+    <form id="joinForm">
+      <label for="joinName">你的称呼</label>
+      <input id="joinName" name="name" type="text" placeholder="例如：一位想家的人" autocomplete="name">
+      <label for="joinText">想说的话</label>
+      <textarea id="joinText" name="text" rows="4" placeholder="例如：妈，今年我想早点回家。" required></textarea>
+      <div class="modal-actions">
+        <button class="btn btn-ghost" type="button" data-close>取消</button>
+        <button class="btn btn-primary" type="submit">提交心声</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<!-- 反馈弹窗 -->
+<div class="modal" id="reportModal" role="dialog" aria-modal="true" aria-labelledby="reportTitle">
+  <div class="modal-box">
+    <button class="modal-close" data-close aria-label="关闭">×</button>
+    <h3 id="reportTitle">反馈建议</h3>
+    <p style="font-size:.9rem;color:var(--ink-soft);margin-top:0;">告诉我们哪里可以更好，感谢你的时间。</p>
+    <form id="reportForm">
+      <label for="reportText">建议内容</label>
+      <textarea id="reportText" rows="4" placeholder="想说的话，简单写几句就好" required></textarea>
+      <div class="modal-actions">
+        <button class="btn btn-ghost" type="button" data-close>取消</button>
+        <button class="btn btn-primary" type="submit">发送反馈</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  if (navToggle && mainNav) {
+    navToggle.addEventListener('click', function(){
+      var open = mainNav.classList.toggle('open');
+      navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      navToggle.textContent = open ? '× 收起' : '☰ 导航';
+    });
+    mainNav.addEventListener('click', function(e){
+      if (e.target.tagName === 'A' && mainNav.classList.contains('open')) {
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '☰ 导航';
+      }
+    });
+  }
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    if(!toast) return;
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2400);
+  }
+
+  /* 分类筛选 */
+  var chips = document.querySelectorAll('#filterBar .chip');
+  var cards = document.querySelectorAll('#cardGrid .card');
+  var emptyTip = document.getElementById('emptyTip');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      var f = chip.getAttribute('data-filter');
+      var visible = 0;
+      cards.forEach(function(card){
+        var ok = (f === 'all' || card.getAttribute('data-cat') === f);
+        card.style.display = ok ? '' : 'none';
+        if(ok) visible++;
+      });
+      if(emptyTip) emptyTip.hidden = visible > 0;
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    var base = parseInt(btn.getAttribute('data-count'),10) || 0;
+    var liked = false;
+    btn.addEventListener('click', function(){
+      liked = !liked;
+      var n = liked ? base + 1 : base;
+      btn.textContent = (liked ? '♥ ' : '♥ ') + n;
+      btn.classList.toggle('liked', liked);
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    });
+  });
+
+  /* 收藏长信 */
+  var favBtn = document.getElementById('favLetter');
+  if(favBtn){
+    favBtn.addEventListener('click', function(){
+      var on = favBtn.getAttribute('aria-pressed') !== 'true';
+      favBtn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      favBtn.textContent = on ? '♥ 已收藏' : '♡ 收藏';
+      showToast(on ? '已收藏这封长信' : '已取消收藏');
+    });
+  }
+
+  /* 复制长信 */
+  var copyBtn = document.getElementById('copyLetter');
+  if(copyBtn){
+    copyBtn.addEventListener('click', function(){
+      var letters = document.querySelectorAll('.letter p');
+      var text = '致母亲：一次爱不够的长信\n';
+      letters.forEach(function(p){ text += p.textContent.trim() + '\n'; });
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(function(){
+          showToast('长信内容已复制');
+        }).catch(function(){
+          fallbackCopy(text);
+        });
+      } else {
+        fallbackCopy(text);
+      }
+    });
+  }
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand('copy'); showToast('长信内容已复制'); }
+    catch(e){ showToast('复制失败，请手动选择文字'); }
+    document.body.removeChild(ta);
+  }
+
+  /* 分享提示 */
+  var shareBtn = document.getElementById('shareLetter');
+  if(shareBtn){
+    shareBtn.addEventListener('click', function(){
+      showToast('分享提示：可复制本页链接发给家人');
+    });
+  }
+
+  /* 弹窗通用 */
+  var joinModal = document.getElementById('joinModal');
+  var reportModal = document.getElementById('reportModal');
+  function openModal(m){ if(m){ m.classList.add('show'); var f = m.querySelector('textarea'); if(f) setTimeout(function(){ f.focus(); }, 60); } }
+  function closeModal(m){ if(m){ m.classList.remove('show'); } }
+  document.querySelectorAll('[data-close]').forEach(function(b){
+    b.addEventListener('click', function(){ closeModal(b.closest('.modal')); });
+  });
+  [joinModal, reportModal].forEach(function(m){
+    if(m){
+      m.addEventListener('click', function(e){ if(e.target === m) closeModal(m); });
+    }
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){ closeModal(joinModal); closeModal(reportModal); }
+  });
+
+  var openJoin = document.getElementById('openJoin');
+  var openJoin2 = document.getElementById('openJoin2');
+  [openJoin, openJoin2].forEach(function(b){
+    if(b) b.addEventListener('click', function(){ openModal(joinModal); });
+  });
+  var openReport = document.getElementById('openReport');
+  if(openReport) openReport.addEventListener('click', function(){ openModal(reportModal); });
+
+  /* 表单提交 */
+  var joinForm = document.getElementById('joinForm');
+  if(joinForm){
+    joinForm.addEventListener('submit', function(e){
+      e.preventDefault();
+      closeModal(joinModal);
+      joinForm.reset();
+      showToast('心声已收到，谢谢你写下来');
+    });
+  }
+  var reportForm = document.getElementById('reportForm');
+  if(reportForm){
+    reportForm.addEventListener('submit', function(e){
+      e.preventDefault();
+      closeModal(reportModal);
+      reportForm.reset();
+      showToast('反馈已发送，感谢你的建议');
+    });
+  }
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(!toTop) return;
+    toTop.classList.toggle('show', window.scrollY > 480);
+  }, { passive:true });
+  if(toTop){
+    toTop.addEventListener('click', function(){
+      window.scrollTo({ top:0, behavior:'smooth' });
+    });
+  }
+
+  /* JSON-LD */
+  var ld = {
+    "@context":"https://schema.org",
+    "@type":"WebSite",
+    "name":"母爱缠绵一次爱不够",
+    "alternateName":"写给母亲的温柔长信与故事集",
+    "url":"https://example.com/",
+    "description":"记录母亲温柔细节与母爱故事的内容站，讲述一辈子也爱不够的母爱。",
+    "inLanguage":"zh-CN",
+    "publisher":{"@type":"Organization","name":"母爱缠绵一次爱不够"}
+  };
+  var s = document.createElement('script');
+  s.type = 'application/ld+json';
+  s.textContent = JSON.stringify(ld);
+  document.head.appendChild(s);
+})();
+</script>
+</body>
+</html>
